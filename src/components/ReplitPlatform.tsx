@@ -177,7 +177,6 @@ export const ReplitPlatform: React.FC<ReplitPlatformProps> = ({
       case 'run':
       case 'python':
       case 'node':
-      case 'cargo':
       case 'go':
         newLines.push({
           id: String(Date.now() + 1),
